@@ -1,37 +1,67 @@
-# Hola, un placer, mi nombre es Jesús Suárez👋
+# Jesús Suárez 👋
 
-![Fondo Principal de Github](fondo.png)
+> Estudiante de Ingeniería en Sistemas • Apasionado por el Frontend y el Diseño Gráfico
 
-## <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHducWd3OGM4YXd2cXllZnc1ejZrdGNwN3R0aDJ1cmVhZWdjOW42aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/NeINOsLLPNP6U/giphy.gif" width="50"/>  Programador y Desarrollador de Software
+<div align="center">
+  <p align="center">
+    <a href="https://github.com/JSuarez03"><img alt="fondo" src="fondo.png" width="100%"/></a>
+  </p>
+</div>
 
-Soy estudiante de Ingeniería en Sistemas.
-Actualmente me encuentro en formación para aprender nuevas tecnologías en el área de Programación. Desde 2022 comienza aprendiendo lo básico de HTML5 y CSS3, mientras que en la universidad aprende a C++. Además, inició en el backend en 2023 con PHP y MySQL, y reforzaba mis conocimientos realizando proyectos. Después de indagar en diferentes ramas de la programación me gusta el desarrollo de aplicaciones móviles y Desarrollo Web Fronted.
+---
 
-* 🌍 Venezuela
-* 🧠 Estoy aprendiendo Inglés.
-* 🤝 Estoy abierto a colaborar en Proyectos que me permitan obtener nuevos conocimientos y habilidades.
+### Acerca de mí
+Soy estudiante de Ingeniería en Sistemas y estoy en constante formación en tecnologías web y diseño gráfico. Empecé en 2022 con HTML5 y CSS3, y desde entonces busco aprender buenas prácticas, accesibilidad y experiencias visuales modernas.
 
-## Tecnologías.
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-663399.svg?style=for-the-badge&logo=css&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/Tailwindcss-00bbb2.svg?style=for-the-badge&logo=tailwindcss&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-330F63.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-ffff00.svg?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Java](https://img.shields.io/badge/java-b30b0b.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Postgres](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+- 🌍 Venezuela
+- 🧠 Aprendiendo inglés
+- 🤝 Abierto a colaboraciones y proyectos educativos
 
-## Diseño Gráfico
-![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white)
+---
 
-## Mis Redes Sociales
- [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://www.instagram.com/jesusenrique378/) [![Facebook](https://img.shields.io/badge/Facebook-2101d6.svg?style=for-the-badge&logo=Facebook&logoColor=white)](https://www.facebook.com/jesusenrique.suarezaguirre.7) [![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/jesusenrique0012) [![X](https://img.shields.io/badge/Twitter-%23000000.svg?style=for-the-badge&logo=X&logoColor=white)](https://www.x.com/jesusenrique378) [![Threads](https://img.shields.io/badge/Threads-%23000000.svg?style=for-the-badge&logo=Threads&logoColor=white)](https://www.threads.net/@jesusenrique378)
+### Tecnologías
 
-## Contacto
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-2932E1.svg?style=for-the-badge&logo=LinkedIn&logoColor=white)](https://www.linkedin.com/in/jesus-suarez-88788b1a0) 
-<!--[![Gmail](https://img.shields.io/badge/Gmail-941a04.svg?style=for-the-badge&logo=gmail&logoColor=white)](https://www.linkedin.com/in/jesus-suarez-88788b1a0) -->
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black"/>
+  <img alt="Git" src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white"/>
+</p>
 
+### Diseño gráfico
 
+<p>
+  <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white"/>
+  <img alt="Illustrator" src="https://img.shields.io/badge/Illustrator-%23FF7A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white"/>
+</p>
 
+---
 
-## Estadísticas
+### Proyectos destacados
+- Ver todos mis proyectos en mi perfil: [JSuarez03 — Repositorios](https://github.com/JSuarez03?tab=repositories)
 
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=JSuarez03&include_all_commits=true&count_private=true&show_icons=true&line_height=20&theme=aura" alt="my Github Stats"/>
+(Si quieres, puedo añadir aquí tarjetas con tus proyectos más importantes: título, descripción corta y links.)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=aura)
+---
 
+### Contacto & Redes
+<p>
+  <a href="https://www.linkedin.com/in/jesus-suarez-88788b1a0"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.instagram.com/jesusenrique378/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+</p>
 
+---
 
+### Estadísticas (GitHub)
+
+<p align="center">
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JSuarez03&include_all_commits=true&count_private=true&show_icons=true&line_height=21&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+Si quieres un estilo aún más visual (tarjetas de proyectos, timeline, GIFs animados, o una versión en inglés), dime qué prefieres y lo adapto.
