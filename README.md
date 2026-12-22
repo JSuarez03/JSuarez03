@@ -1,4 +1,4 @@
-![Banner](fondo.png)
+<img src="fondo.png" alt="Banner" width="65%" />
 
 # Jesús Suárez
 
@@ -13,21 +13,29 @@ Ingeniero de Sistemas enfocado en entregar aplicaciones prácticas web, de escri
 
 ---
 
-### Stack
+### Skills
 
-![Stack](https://skillicons.dev/icons?i=react,ts,js,tailwind,electron,python,php,nodejs,java,spring,cs,dotnet,django,mysql,postgres,supabase,git,github,vercel&theme=dark)
+| Frontend & UI | Backend & Databases | Tools & Design |
+| :---: | :---: | :---: |
+| ![Frontend](https://skillicons.dev/icons?i=react,ts,js,tailwind,electron,html,css&theme=dark) | ![Backend](https://skillicons.dev/icons?i=python,php,nodejs,java,spring,cs,dotnet,django,mysql,postgres,supabase&theme=dark) | ![Tools](https://skillicons.dev/icons?i=git,github,vercel,ps,ai&theme=dark) |
 
-**También:** SQL Server · SQLite · Render · Git Bash · Linux · HTML5 · CSS3 · Adobe Photoshop · Adobe Illustrator · Canva
+**También:** SQL Server · SQLite · Render · Git Bash · Linux · Canva
+
+### Operating Systems
+
+| Windows | Linux |
+| :---: | :---: |
+| ![Windows](https://skillicons.dev/icons?i=windows&theme=dark) | ![Linux](https://skillicons.dev/icons?i=linux&theme=dark) |
 
 ---
 
-### Estadísticas
+### Contributions & Stats
+
+> Genera y copia aquí la URL directa de imagen/SVG desde [awesome-github-stats.azurewebsites.net](https://awesome-github-stats.azurewebsites.net/) para tu usuario `JSuarez03` (si tu visor no admite HTML, la matriz de píxeles animada de la captura suele ser un SVG/imagen externa o widget de terceros).
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
 | ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JSuarez03&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true&hide=prs&hide_border=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=nightowl&langs_count=8&hide_border=true) |
-
-![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JSuarez03&theme=nightowl)
 
 ---
 
@@ -49,11 +57,8 @@ Ver todos mis repositorios: [github.com/JSuarez03](https://github.com/JSuarez03?
 
 ---
 
-### Contacto
+### Contacts
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-suarez-88788b1a0)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/jesusenrique378/)
-[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Jesusenrique378)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1118559951539933274)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@jesus_suarez378?_r=1&_t=ZS-9CRPmYM9kSz)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
+| LinkedIn | Email | X | Discord | TikTok |
+| :---: | :---: | :---: | :---: | :---: |
+| [![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/jesus-suarez-88788b1a0) | [![Email](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:tu-correo@ejemplo.com) | [![X](https://skillicons.dev/icons?i=twitter&theme=dark)](https://x.com/Jesusenrique378) | [![Discord](https://skillicons.dev/icons?i=discord&theme=dark)](https://discord.com/users/1118559951539933274) | [![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@jesus_suarez378?_r=1&_t=ZS-9CRPmYM9kSz) |
