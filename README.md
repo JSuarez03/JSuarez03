@@ -15,17 +15,17 @@ Ingeniero de Sistemas enfocado en entregar aplicaciones prácticas web, de escri
 
 ### Stack
 
-![Stack](https://skillicons.dev/icons?i=react,ts,js,tailwindcss,electron,python,php,nodejs,java,spring,cs,dotnet,django,mysql,postgresql,supabase,git,github,vercel,render&theme=dark)
+![Stack](https://skillicons.dev/icons?i=react,ts,js,tailwind,electron,python,php,nodejs,java,spring,cs,dotnet,django,mysql,postgres,supabase,git,github,vercel&theme=dark)
 
-**También:** SQL Server · SQLite · Git Bash · Linux · HTML5 · CSS3 · Adobe Photoshop · Adobe Illustrator · Canva
+**También:** SQL Server · SQLite · Render · Git Bash · Linux · HTML5 · CSS3 · Adobe Photoshop · Adobe Illustrator · Canva
 
 ---
 
-### Estadísticas (tema Night Owl)
+### Estadísticas
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JSuarez03&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true&hide=prs)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=nightowl&langs_count=8)
+| GitHub Stats | Top Languages |
+| :---: | :---: |
+| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JSuarez03&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true&hide=prs&hide_border=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=nightowl&langs_count=8&hide_border=true) |
 
 ![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JSuarez03&theme=nightowl)
 
@@ -51,4 +51,9 @@ Ver todos mis repositorios: [github.com/JSuarez03](https://github.com/JSuarez03?
 
 ### Contacto
 
-[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/jesus-suarez-88788b1a0) [![Email](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:tu-correo@ejemplo.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jesus-suarez-88788b1a0)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/jesusenrique378/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Jesusenrique378)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.com/users/1118559951539933274)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=flat-square&logo=tiktok&logoColor=white)](https://www.tiktok.com/@jesus_suarez378?_r=1&_t=ZS-9CRPmYM9kSz)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tu-correo@ejemplo.com)
