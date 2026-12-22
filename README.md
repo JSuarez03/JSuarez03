@@ -31,11 +31,10 @@ Ingeniero de Sistemas enfocado en entregar aplicaciones prácticas web, de escri
 
 ### Contributions & Stats
 
-> Genera y copia aquí la URL directa de imagen/SVG desde [awesome-github-stats.azurewebsites.net](https://awesome-github-stats.azurewebsites.net/) para tu usuario `JSuarez03` (si tu visor no admite HTML, la matriz de píxeles animada de la captura suele ser un SVG/imagen externa o widget de terceros).
 
 | GitHub Stats | Top Languages |
 | :---: | :---: |
-| ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JSuarez03&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true&hide=prs&hide_border=true) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=nightowl&langs_count=8&hide_border=true) |
+| [![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/JSuarez03?cardType=github&theme=tokyonight&fontFamily=&preferLogin=false)](https://git.io/awesome-stats-card) | ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=nightowl&langs_count=8&hide_border=true) |
 
 ---
 
