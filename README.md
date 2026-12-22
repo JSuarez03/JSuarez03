@@ -1,67 +1,54 @@
-# Jesús Suárez 👋
+![Banner](fondo.png)
 
-> Estudiante de Ingeniería en Sistemas • Apasionado por el Frontend y el Diseño Gráfico
+# Jesús Suárez
 
-<div align="center">
-  <p align="center">
-    <a href="https://github.com/JSuarez03"><img alt="fondo" src="fondo.png" width="100%"/></a>
-  </p>
-</div>
+**Systems Engineer · Full-Stack Developer · Cybersecurity-Minded Builder**
 
----
+Ingeniero de Sistemas enfocado en entregar aplicaciones prácticas web, de escritorio y basadas en datos en los ámbitos de salud, educación y operaciones. Adaptable por naturaleza —cómodo al incursionar en stacks desconocidos cuando un problema real lo requiere—, con gran atención al cuidado de la interfaz de usuario, la mantenibilidad y los fundamentos de seguridad.
 
-### Acerca de mí
-Soy estudiante de Ingeniería en Sistemas y estoy en constante formación en tecnologías web y diseño gráfico. Empecé en 2022 con HTML5 y CSS3, y desde entonces busco aprender buenas prácticas, accesibilidad y experiencias visuales modernas.
-
-- 🌍 Venezuela
-- 🧠 Aprendiendo inglés
-- 🤝 Abierto a colaboraciones y proyectos educativos
+- 📍 Venezuela · Disponible para trabajo **remoto** (local o internacional)
+- 💼 Abierto a **roles full-time**, **proyectos freelance** y **colaboraciones técnicas**
+- 🛡️ Perfil full-stack con enfoque en **ciberseguridad**
+- 🔄 Actualizando y documentando proyectos de salud, educación y operaciones
 
 ---
 
-### Tecnologías
+### Stack
 
-<p>
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img alt="Git" src="https://img.shields.io/badge/Git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white"/>
-</p>
+![Stack](https://skillicons.dev/icons?i=react,ts,js,tailwindcss,electron,python,php,nodejs,java,spring,cs,dotnet,django,mysql,postgresql,supabase,git,github,vercel,render&theme=dark)
 
-### Diseño gráfico
-
-<p>
-  <img alt="Photoshop" src="https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white"/>
-  <img alt="Illustrator" src="https://img.shields.io/badge/Illustrator-%23FF7A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white"/>
-</p>
+**También:** SQL Server · SQLite · Git Bash · Linux · HTML5 · CSS3 · Adobe Photoshop · Adobe Illustrator · Canva
 
 ---
 
-### Proyectos destacados
-- Ver todos mis proyectos en mi perfil: [JSuarez03 — Repositorios](https://github.com/JSuarez03?tab=repositories)
+### Estadísticas (tema Night Owl)
 
-(Si quieres, puedo añadir aquí tarjetas con tus proyectos más importantes: título, descripción corta y links.)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JSuarez03&show_icons=true&theme=nightowl&include_all_commits=true&count_private=true&hide=prs)
 
----
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=nightowl&langs_count=8)
 
-### Contacto & Redes
-<p>
-  <a href="https://www.linkedin.com/in/jesus-suarez-88788b1a0"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="https://www.instagram.com/jesusenrique378/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
-</p>
+![Profile Summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JSuarez03&theme=nightowl)
 
 ---
 
-### Estadísticas (GitHub)
+### Proyectos destacados *(en actualización)*
 
-<p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=JSuarez03&include_all_commits=true&count_private=true&show_icons=true&line_height=21&theme=tokyonight" />
-</p>
+| Proyecto | Ámbito | Enfoque técnico |
+| :--- | :--- | :--- |
+| Sistema de citas para óptica | Salud / Operaciones | Full-stack web |
+| Historiales clínicos de odontología | Salud | Datos sensibles, trazabilidad |
+| Sistema de biblioteca universitaria | Educación | Gestión de usuarios y catálogo |
+| Emisión de notas para colegio | Educación | Reportes y flujo escolar |
+| Repositorio de trabajos de grado y tesis | Educación | Búsqueda y archivo documental |
+| Gestor inteligente de datos clínicos | Salud | Datos, automatización |
+| Sistema de asistencia escolar | Educación | Registro y seguimiento |
 
-<p align="center">
-  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JSuarez03&layout=compact&theme=tokyonight" />
-</p>
+Cada proyecto refleja capacidad de adaptación al stack que exige el problema, priorizando **mantenibilidad, seguridad y experiencia de usuario**.
+
+Ver todos mis repositorios: [github.com/JSuarez03](https://github.com/JSuarez03?tab=repositories)
 
 ---
 
-Si quieres un estilo aún más visual (tarjetas de proyectos, timeline, GIFs animados, o una versión en inglés), dime qué prefieres y lo adapto.
+### Contacto
+
+[![LinkedIn](https://skillicons.dev/icons?i=linkedin&theme=dark)](https://www.linkedin.com/in/jesus-suarez-88788b1a0) [![Email](https://skillicons.dev/icons?i=gmail&theme=dark)](mailto:tu-correo@ejemplo.com)
